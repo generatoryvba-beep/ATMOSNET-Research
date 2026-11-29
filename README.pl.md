@@ -1,0 +1,40 @@
+# ATMOSNET-Research
+
+[English](README.md) · [IronAI Studio](https://ironai.studio)
+
+Niezależne badania nad protokołem RS485 ATMOSNET i regulatorem ogrzewania ATMOS ACD04. Autorem opracowania i właścicielem praw do własnego kodu, dokumentacji i opracowanych przykładów jest IronAI Studio. Projekt nie jest oficjalnie powiązany z ATMOS ani przez niego autoryzowany.
+
+## Najważniejsze wyniki
+
+| Wynik | Podstawa |
+| --- | --- |
+| **53 kompletne ramki** | Oba CRC zweryfikowano w dwóch wcześniejszych zapisach pasywnych z transmisji 57600 bit/s, 8E1. |
+| **608 rekordów ekranowych** | Odczytano je ze strumienia kierowanego na adres `000010`. |
+| **12 kanałów temperatury** | Zidentyfikowano je na podstawie przechwyconych rekordów i tabel etykiet w firmware. |
+| **4 wersje firmware** | Porównano AC16D 1.051, 1.061, 2.00 i 2.06.01 (2.06-SP5). |
+
+Dokumentacja rozróżnia [obserwacje pasywne i wcześniejsze próby](docs/evidence.md), [ustalenia z analizy firmware](research/firmware.md) oraz [otwarte zagadnienia](research/open-questions.md). Opisuje [ramki, adresowanie i CRC](protocol/transport.md), [zegar i telemetrię temperatur](protocol/telemetry.md) oraz [odpytywanie WG1000](research/wg1000.md).
+
+## Uruchomienie dekodera
+
+Uruchom polecenie z katalogu głównego repozytorium przy użyciu Pythona 3. Dekoder korzysta z biblioteki standardowej.
+
+```sh
+python protocol/decode.py captures/examples.jsonl
+```
+
+Dekoder wypisuje jeden obiekt JSON na ramkę. Pierwszy wiersz przedstawia zanonimizowane rozgłoszenie zegara. Przykładowa godzina 12:00:00 odpowiada 43 200 sekundom od północy.
+
+```json
+{"sequence": 1, "kind": 1, "address": "000000", "payload_length": 13, "rtc": {"date": "2016-01-02", "weekday": 6, "seconds": 43200, "reference": "000000"}}
+```
+
+Następny wiersz zawiera przykładową temperaturę wody kotłowej `WF` równą `42.5` °C. Aby dekodować zapis USB, dodaj `--usb` przed ścieżką pliku. [Pochodzenie próbek](captures/README.md) · [Format zapisu USB](firmware/README.md)
+
+## Pasywny odbiornik
+
+[Firmware](firmware/README.md) dla Waveshare ESP32-S3-RS485-CAN 32154 skompilowano lokalnie. **Konfiguracja sprzętowa pasywnego odbiornika nie została jeszcze zweryfikowana stanowiskowo.** [Schemat podłączenia](hardware/README.md) przewiduje osobny odbiornik RS485 bez nadajnika i wymaga fizycznego odłączenia wbudowanych zacisków RS485 płytki. Wyniki kontroli i listę wyłączeń zawiera [audyt publikacji](docs/audit.md).
+
+## Licencje
+
+© 2026 IronAI Studio. Własny kod udostępniono na licencji [MIT](LICENSE-MIT.txt), a własną dokumentację i opracowane przykłady na licencji [CC BY 4.0](LICENSE-CC-BY-4.0.txt). [Zakres licencji i zasady podania autorstwa](LICENSING.md)

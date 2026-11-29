@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 IronAI Studio
+
+__pycache__/
+*.py[cod]
+/build/
+/.build/
+*.elf
+*.bin
+*.zip
+*.pck
+*.arm
+*.asm
+*.log
+*.pcap*
+*.local.*
+.env
+.env.*
