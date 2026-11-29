@@ -11,6 +11,8 @@ Credit **IronAI Studio — ATMOSNET-Research** when reusing CC BY 4.0 material, 
 
 The licenses apply to rights held by IronAI Studio in these materials. Manufacturer firmware, third-party documentation linked from this repository, and ATMOS names and marks remain under their respective rights holders.
 
+The [IronAI Studio logo](assets/iron-ai-studio.svg) is a separate brand asset. IronAI Studio reserves rights in the logo, which is outside the MIT and CC BY 4.0 grants above.
+
 ## Zakres licencji
 
 **Prawa autorskie © 2026 IronAI Studio.** [IronAI Studio](https://ironai.studio) jest autorem i właścicielem praw do wymienionych poniżej własnych materiałów.
@@ -23,3 +25,5 @@ The licenses apply to rights held by IronAI Studio in these materials. Manufactu
 Przy ponownym wykorzystaniu materiałów na CC BY 4.0 podaj **IronAI Studio — ATMOSNET-Research**, zamieść odnośniki do projektu i licencji oraz wskaż wprowadzone zmiany. Przy rozpowszechnianiu kodu na MIT zachowaj informacje o prawach autorskich i warunkach licencji zgodnie z jej treścią.
 
 Licencje obejmują prawa IronAI Studio do tych materiałów. Prawa do firmware producenta, dokumentacji zewnętrznej oraz nazw i znaków ATMOS przysługują ich odpowiednim właścicielom.
+
+[Logo IronAI Studio](assets/iron-ai-studio.svg) stanowi odrębny znak marki. IronAI Studio zastrzega prawa do logo. Powyższe licencje MIT i CC BY 4.0 go nie obejmują.

@@ -1,8 +1,18 @@
-# ATMOSNET-Research
+<p align="center">
+  <a href="https://ironai.studio"><img src="assets/iron-ai-studio.svg" width="300" alt="IronAI Studio"></a>
+</p>
 
-[English](README.md) · [IronAI Studio](https://ironai.studio)
+<h1 align="center">ATMOSNET-Research</h1>
 
-Niezależne badania nad protokołem RS485 ATMOSNET i regulatorem ogrzewania ATMOS ACD04. Autorem opracowania i właścicielem praw do własnego kodu, dokumentacji i opracowanych przykładów jest IronAI Studio. Projekt nie jest oficjalnie powiązany z ATMOS ani przez niego autoryzowany.
+<p align="center"><strong>Niezależne badania protokołu</strong><br>
+ATMOS ACD04 · ATMOSNET · RS485</p>
+
+<p align="center">
+  <a href="README.md">English</a> ·
+  <a href="https://ironai.studio/atmos-wifi/">ATMOS-WiFi na ironai.studio</a>
+</p>
+
+Niezależne badania nad protokołem RS485 ATMOSNET i regulatorem ogrzewania ATMOS ACD04. Autorem opracowania i właścicielem praw do własnego kodu, dokumentacji i opracowanych przykładów jest IronAI Studio. To niezależny projekt badawczy. Publikowane narzędzia nie są oficjalnym oprogramowaniem ATMOS.
 
 ## Najważniejsze wyniki
 
@@ -33,7 +43,7 @@ Następny wiersz zawiera przykładową temperaturę wody kotłowej `WF` równą 
 
 ## Pasywny odbiornik
 
-[Firmware](firmware/README.md) dla Waveshare ESP32-S3-RS485-CAN 32154 skompilowano lokalnie. **Konfiguracja sprzętowa pasywnego odbiornika nie została jeszcze zweryfikowana stanowiskowo.** [Schemat podłączenia](hardware/README.md) przewiduje osobny odbiornik RS485 bez nadajnika i wymaga fizycznego odłączenia wbudowanych zacisków RS485 płytki. Wyniki kontroli i listę wyłączeń zawiera [audyt publikacji](docs/audit.md).
+[Firmware](firmware/README.md) dla Waveshare ESP32-S3-RS485-CAN 32154 skompilowano lokalnie. **Konfiguracja sprzętowa pasywnego odbiornika nie została jeszcze zweryfikowana stanowiskowo.** [Schemat podłączenia](hardware/README.md) przewiduje osobny odbiornik RS485 bez nadajnika i wymaga fizycznego odłączenia wbudowanych zacisków RS485 płytki. [Zdjęcia modułu w dokumentacji Waveshare](https://docs.waveshare.com/ESP32-S3-RS485-CAN) · [Audyt publikacji](docs/audit.md)
 
 ## Licencje
 

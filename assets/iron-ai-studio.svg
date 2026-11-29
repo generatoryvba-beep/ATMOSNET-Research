@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14 -10 342 106" role="img" aria-label="Iron AI Studio">
+  <!-- Light-on-dark version of the studio wordmark, following the original letterforms. -->
+  <rect x="-14" y="-10" width="342" height="106" rx="12" fill="#111212"/>
+  <g transform="translate(-96 -141)" fill="#edece9" fill-rule="evenodd">
+    <path d="M101 153h15v41h-15zM120 153h38c10 0 15 5 15 14 0 8-4 12-12 13l18 14h-21l-23-20v20h-15v-29l15 3v4h19c3 0 4-1.5 4-4.2 0-3-1.2-4.4-4.5-4.4H120z"/>
+    <path d="M188 153h28c9 0 14 4 14 12v18c0 8-4.5 11-14 11h-28c-9 0-14-4-14-11v-18c0-8 5-12 14-12zm2.5 10c-2.2 0-3.2 1.3-3.2 3.5V180c0 2 1.2 3.3 3.4 3.3h22.7c2.1 0 3.2-1.2 3.2-3.3v-13.5c0-2.2-1.1-3.5-3.4-3.5z"/>
+    <path d="M233 153h13.5l28 23v-23h14v41h-13.3L247.4 171v23H233z"/>
+    <path fill="#dcb879" d="M286.8 197.5l39.3-52h22.4l28.7 43.6v-43.6h22v52h-39.5l-7.1-10.4h-33.7l-7.7 10.4zm37.2-20h22.6l-10.8-17.2z"/>
+    <path fill="#c3c4c4" d="M101 214h71v1h-71zm229 0h69v1h-69z"/>
+    <text x="251" y="222" fill="#dcdddd" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="6.7" textLength="147" lengthAdjust="spacingAndGlyphs">STUDIO</text>
+  </g>
+</svg>

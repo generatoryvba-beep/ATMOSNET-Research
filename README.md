@@ -1,8 +1,18 @@
-# ATMOSNET-Research
+<p align="center">
+  <a href="https://ironai.studio"><img src="assets/iron-ai-studio.svg" width="300" alt="IronAI Studio"></a>
+</p>
 
-[Polski](README.pl.md) · [IronAI Studio](https://ironai.studio)
+<h1 align="center">ATMOSNET-Research</h1>
 
-Independent research into the ATMOSNET RS485 protocol and the ATMOS ACD04 heating controller. IronAI Studio authored this research and holds the rights to the original code, documentation, and curated examples. The project has no official affiliation with or endorsement from ATMOS.
+<p align="center"><strong>Independent protocol research</strong><br>
+ATMOS ACD04 · ATMOSNET · RS485</p>
+
+<p align="center">
+  <a href="README.pl.md">Polski</a> ·
+  <a href="https://ironai.studio/atmos-wifi/">ATMOS-WiFi on ironai.studio</a>
+</p>
+
+Independent research into the ATMOSNET RS485 protocol and the ATMOS ACD04 heating controller. IronAI Studio authored this research and holds the rights to the original code, documentation, and curated examples. The project is independent of ATMOS. The tools provided here are unofficial and are not endorsed by ATMOS.
 
 ## Research highlights
 
@@ -33,7 +43,7 @@ The next line identifies boiler-water channel `WF` with an example value of `42.
 
 ## Passive receiver
 
-The [firmware](firmware/README.md) for Waveshare ESP32-S3-RS485-CAN 32154 was compiled locally. **The receive-only hardware configuration has yet to be bench-tested.** The [wiring guide](hardware/README.md) specifies a separate RS485 receiver with no line driver and requires the board's built-in RS485 terminals to stay disconnected. See the [publication audit](docs/audit.md) for verification details and exclusions.
+The [firmware](firmware/README.md) for Waveshare ESP32-S3-RS485-CAN 32154 was compiled locally. **The receive-only hardware configuration has yet to be bench-tested.** The [wiring guide](hardware/README.md) specifies a separate RS485 receiver with no line driver and requires the board's built-in RS485 terminals to stay disconnected. [Module photos in the Waveshare documentation](https://docs.waveshare.com/ESP32-S3-RS485-CAN) · [Publication audit](docs/audit.md)
 
 ## Licensing
 
