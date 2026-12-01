@@ -25,6 +25,18 @@ Independent research into the ATMOSNET RS485 protocol and the ATMOS ACD04 heatin
 
 The notes distinguish [passive observations and historical tests](docs/evidence.md), [findings from firmware](research/firmware.md), and [open questions](research/open-questions.md). They cover [framing, addressing and CRC](protocol/transport.md), [clock and temperature telemetry](protocol/telemetry.md), and [WG1000 polling](research/wg1000.md).
 
+## Offline gateway research — 1 December 2026
+
+The [new public research package](research/wg1000-offline-2026-12-01/README.md) includes a Python gateway state model, schedule and name-page CRC algorithms, write-verification logic and an in-memory Thumb-2 interpreter.
+
+- Synthetic synchronization of a 23-word CRC list, covering 15 weeks (105 day blocks) and eight name pages.
+- Write verification that separates receipt, fresh readback and persistence after a restart.
+- Reproducible tests using published anonymized examples and synthetic vectors; 12 offline tests passed at publication.
+
+These experiments do not establish hardware compatibility or the flash behavior of a physical controller. The model uses a deliberately synthetic application profile and has no device transport. No private captures or manufacturer firmware are included. Marek Pilch contributed to the earlier collaborative research.
+
+[Research report](research/wg1000-offline-2026-12-01/REPORT.md) · [Synthetic profile](research/wg1000-offline-2026-12-01/PROFILE.md)
+
 ## Run the decoder
 
 Use Python 3 from the repository root. No external Python packages are required.
