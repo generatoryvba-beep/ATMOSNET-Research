@@ -25,6 +25,18 @@ Niezależne badania nad protokołem RS485 ATMOSNET i regulatorem ogrzewania ATMO
 
 Dokumentacja rozróżnia [obserwacje pasywne i wcześniejsze próby](docs/evidence.md), [ustalenia z analizy firmware](research/firmware.md) oraz [otwarte zagadnienia](research/open-questions.md). Opisuje [ramki, adresowanie i CRC](protocol/transport.md), [zegar i telemetrię temperatur](protocol/telemetry.md) oraz [odpytywanie WG1000](research/wg1000.md).
 
+## Badania bramki offline — 1 grudnia 2026 r.
+
+[Nowy publiczny pakiet badawczy](research/wg1000-offline-2026-12-01/README.md) zawiera model stanowy bramki w Pythonie, algorytmy CRC harmonogramów i stron nazw, logikę weryfikacji zapisu oraz interpreter Thumb-2 działający w pamięci.
+
+- Syntetyczna synchronizacja listy 23 słów CRC, obejmująca 15 tygodni (105 bloków dni) i osiem stron nazw.
+- Rozróżnienie potwierdzenia odbioru, świeżego odczytu zwrotnego i trwałości zmiany po restarcie.
+- Odtwarzalne testy na publicznych zanonimizowanych przykładach i wektorach syntetycznych; przy publikacji zaliczono 12 testów offline.
+
+Eksperymenty nie potwierdzają zgodności sprzętowej ani zachowania pamięci flash fizycznego regulatora. Model wykorzystuje celowo syntetyczny profil poleceń i nie ma interfejsu do komunikacji z urządzeniem. Pakiet nie zawiera prywatnych nagrań ani firmware producenta. Wcześniejsze wspólne badania prowadzono z Markiem Pilchem.
+
+[Raport badawczy (EN)](research/wg1000-offline-2026-12-01/REPORT.md) · [Profil syntetyczny (EN)](research/wg1000-offline-2026-12-01/PROFILE.md)
+
 ## Uruchomienie dekodera
 
 Uruchom polecenie z katalogu głównego repozytorium przy użyciu Pythona 3. Dekoder korzysta z biblioteki standardowej.
